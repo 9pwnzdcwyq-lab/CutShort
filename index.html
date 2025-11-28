@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+   <head>
+      <link rel="icon" type="image/png" href="CS.png">
+      <meta charset="UTF-8">
+      <title>CutShort</title>
+      <link rel="stylesheet" href="style.css">
+    <title>CutShort</title>
+   </head> 
+<body>
+  <h1>CutShort</h1>
+  <!--Ths is the title-->
+  <h2>Just Cut it Short!</h2>
+  <input type="text" id="searchBar" placeholder="Search websites..." />
+  <p id="noResultsMessage" style="display: none; font-weight: bold; color: red;"></p>
+
+  <h2>This is a website where you can take a shortcut to the 10 most visited websites in the world.</h2>
+  <!--This is the tagline-->
+  <h3>Version: 1.3 (06/03/2025 at 09:52 PM Central European Time) | The information is accurate as of February 2025. | We're not planning on updating the information yet, just the website.</h3>
+  <!--This is some information about the website-->
+  <h3>The main theme is dark mode, because it saves battery and its the favorite theme of programmers:)</h3>
+  <button class="tooltip-button">Hover to see what we have updated
+    <!--This is a button which gives information about the updates-->
+    <span class="tooltip-text">Auto-brightness got added. At 7 PM, it changes from light- to dark theme. At 7 AM the opposite happens.</span>
+    <!--This contains information about what we have updated-->
+  </button>
+  
+  <div class="toggle-container">
+  <label class="switch">
+    <input type="checkbox" id="manualBrightnessToggle" />
+    <span class="slider round"></span>
+  </label>
+  <span id="manualBrightnessLabel">Light Mode</span>
+</div>
+
+  <!--This is a button, that will change from dark theme to light theme-->
+  <script src="index.js"></script>
+  <!--This connects the HTML to JavaScript-->
+
+  <div class="toggle-container">
+    <label class="switch">
+      <input type="checkbox" id="autoBrightnessToggle">
+      <span class="slider round"></span>
+    </label>
+    <span id="autoBrightnessLabel">Auto Brightness</span>
+  </div>
+  
+
+</body>
+
+   <!--This is where the fun starts-->
+   <ol>
+      <li>
+         <a href="https://www.google.com" class="shortcut-button">Google</a>
+         <div class="details">
+            <span class="view-count">111,991,601,026 views</span><br>
+            <span class="founder">Founders: Google</span><br>
+            <span class="type">Type: Search Engine</span><br>
+            <span class="country">Country: USA</span>
+            <span class="age-rating">Age Rating: 13+</span>
+            <span class="release">Release year: 1996</span></div>
+      </li>
+      <!--Button and information about Google-->
+   </li>
+   <li>
+      <a href="https://www.youtube.com/" class="shortcut-button">YouTube</a>
+      <div class="details">
+         <span class="view-count">51,646,671,268 views</span><br>
+         <span class="founder">Founders: Google</span><br>
+         <span class="type">Type: Video-sharing platform</span><br>
+         <span class="country">Country: USA</span>
+         <span class="age-rating">Age Rating: 13+</span>
+         <span class="release">Release year: 2005</span></div>
+   </li>
+   <!--Button and information about YouTube-->
+   <li>
+      <a href="https://www.facebook.com/" class="shortcut-button">Facebook</a>
+      <div class="details">
+         <span class="view-count">11,240,833,982 views</span><br>
+         <span class="founder">Founders: Meta</span><br>
+         <span class="type">Type: Social networking</span><br>
+         <span class="country">Country: USA</span>
+         <span class="age-rating">Age Rating: 13+</span>
+         <span class="release">Release year: 2004</span></div>
+   </li>
+   <!--Button and information about Facebook-->
+   <li>
+      <a href="https://www.instagram.com/" class="shortcut-button">Instagram</a>
+      <div class="details">
+         <span class="view-count">6,512,384,297 views</span><br>
+         <span class="founder">Founders: Meta</span><br>
+         <span class="type">Type: Social networking</span><br>
+         <span class="country">Country: USA</span>
+         <span class="age-rating">Age Rating: 13+</span>
+         <span class="release">Release year: 2010</span></div>
+   </li>
+   <!--Button and information about Instagram-->
+   <li>
+      <a href="https://www.wikipedia.org/" class="shortcut-button">Wikipedia</a>
+      <div class="details">
+         <span class="view-count">6,787,011,621 views</span><br>
+         <span class="founder">Founders: Wikimedia Foundation</span><br>
+         <span class="type">Type: Encyclopedia</span><br>
+         <span class="country">Country: USA</span>
+         <span class="age-rating">Age Rating: All ages</span>
+         <span class="release">Release year: 2001</span></div>   
+   </li>
+   <!--Button and information about Wikipedia-->
+   <li>
+      <a href="https://www.bing.com/" class="shortcut-button">Bing</a>
+      <div class="details">
+         <span class="view-count">5,284,972,713 views</span><br>
+         <span class="founder">Founders: Microsoft Corporation</span><br>
+         <span class="type">Type: Search Engine</span><br>
+         <span class="country">Country: USA</span>
+         <span class="age-rating">Age Rating: 13+</span>
+         <span class="release">Release year: 2009</span></div>
+   </li>
+   <!--Button and information about Bing-->
+   <li>
+      <a href="https://www.reddit.com/" class="shortcut-button">Reddit</a>
+      <div class="details">
+         <span class="view-count">5,140,764,008 views</span><br>
+         <span class="founder">Founders: Reddit</span><br>
+         <span class="type">Type: Social news aggregation and forum</span><br>
+         <span class="country">Country: USA</span>
+         <span class="age-rating">Age Rating: 13+</span>
+         <span class="release">Release year: 2005</span></div>
+   </li>
+   <!--Button and information about Reddit-->
+   <li>
+      <a href="https://chatgpt.com/" class="shortcut-button">ChatGPT</a>
+      <div class="details">
+         <span class="view-count">4,570,610,591 views</span><br>
+         <span class="founder">Founders: OpenAI</span><br>
+         <span class="type">Type: Generative AI chatbot</span><br>
+         <span class="country">Country: USA</span>
+         <span class="age-rating">Age Rating: 13+</span>
+         <span class="release">Release year: 2022</span></div>
+   </li>
+   <!--Button and information about ChatGPT-->
+   <li>
+      <a href="https://x.com/" class="shortcut-button">X (Twitter)</a>
+      <div class="details">
+         <span class="view-count">4,266,749,129 views</span><br>
+         <span class="founder">Founders: X Corporation</span><br>
+         <span class="type">Type: Social networking</span><br>
+         <span class="country">Country: USA</span>
+         <span class="age-rating">Age Rating: 13+</span>
+         <span class="release">Release year: 2006</span></div>
+   </li>
+   <!--Button and information about X (Twitter)-->
+   <li>
+      <a href="https://www.whatsapp.com/" class="shortcut-button">WhatsApp</a>
+      <div class="details">
+         <span class="view-count">3,208,283,360 views</span><br>
+         <span class="founder">Founders: Meta</span><br>
+         <span class="type">Type: Instant messaging and voice-over-IP </span><br>
+         <span class="country">Country: USA</span><br>
+         <span class="age-rating">Age Rating: 13+</span>
+         <span class="release">Release year: 2009</span></div>
+   </ol>
+   <!--Button and information about WhatsApp-->
+</html>

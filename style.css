@@ -1,0 +1,322 @@
+body {
+    background-color: black;
+    color: white;
+}
+a {
+    color: white;
+    text-decoration: none;
+    font-size: 25px;
+  }
+h1 {
+    color: lightskyblue;
+    font-size: 40px;
+}
+h3 {
+    color: gray;
+}
+p {
+    font-size: 25px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: Black;
+}
+
+ol {
+    padding-left: 0;
+    list-style-type: none;
+    display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+  padding-left: 0;
+  list-style-type: none;
+}
+
+li {
+    margin-bottom: 20px;
+    padding: 10px;
+    background-color: black;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+.shortcut-button {
+    display: inline-block;
+    background-color: lightskyblue;
+    color: black;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    font-family: sans-serif;
+    transition: background-color 0.3s;
+}
+
+.shortcut-button:hover {
+    background-color: #007acc;
+}
+
+
+.details {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 15px; 
+}
+
+
+.details p {
+    font-size: 14px;
+    color: #555;
+    margin: 0; 
+}
+
+
+.view-count {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.founder, .type, .country {
+    font-style: italic;
+}
+
+
+li:hover {
+    background-color: lightslategray;
+}
+
+/* Style each cube/card */
+li {
+  background-color: #111;
+  border-radius: 12px;
+  padding: 20px;
+  height: 300px;  /* fixed height to look like a cube */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: background-color 0.3s ease;
+}
+
+li:hover {
+  background-color: #333;
+}
+
+/* Shortcut button styling */
+.shortcut-button {
+  background-color: lightskyblue;
+  color: black;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  text-align: center;
+  display: block;
+  margin-bottom: 15px;
+}
+
+/* Details styling */
+.details {
+  color: white;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+/* Light mode styles */
+body.light-mode {
+  background-color: white;
+  color: black;
+}
+
+body.light-mode a.shortcut-button {
+  background-color: #007acc; /* a darker blue for light mode */
+  color: white;
+}
+
+body.light-mode li {
+  background-color: #eee;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  color: black;
+}
+
+body.light-mode li:hover {
+  background-color: #ccc;
+}
+
+body.light-mode .details {
+  color: #333;
+}
+
+body.light-mode button#modeToggle {
+  background-color: #333;
+  color: white;
+}
+
+body.light-mode {
+  background-color: white;
+  color: black;
+}
+
+body.light-mode h1 {
+  color: #007acc;  /* a little darker than lightskyblue */
+}
+.tooltip-button {
+  position: relative;
+  cursor: pointer;
+  padding: 8px 16px;
+  background-color: lightskyblue;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  color: black;
+  font-family: sans-serif;
+}
+
+.tooltip-text {
+  visibility: hidden;
+  background-color: black;
+  color: white;
+  text-align: left;
+  border-radius: 6px;
+  padding: 8px;
+  position: absolute;
+  z-index: 1;
+  bottom: 125%; /* places tooltip above the button */
+  left: 50%;
+  margin-left: -110px; /* half of width */
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.tooltip-button:hover .tooltip-text {
+  visibility: visible;
+  opacity: 1;
+  background-color: #006399
+}
+
+#modeToggle {
+  cursor: pointer;
+  padding: 10px 20px;
+  background-color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  color: black;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+#searchBar {
+  width: 100%;
+  max-width: 500px;
+  padding: 12px 20px;
+  margin: 20px 0;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+  background-color: #222;
+  color: white;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+body.light-mode #searchBar {
+  background-color: #eee;
+  color: black;
+}
+
+body.light-mode .tooltip-button {
+  color: white;
+  background-color: #007acc
+}
+
+body.light-mode .tooltip-button:hover {
+  color: white;
+  background-color: #006399;
+}
+
+body.light-mode a.shortcut-button:hover {
+  background-color: #006399;
+  color: white;
+}
+
+.tooltip-button:hover {
+  background-color: #007acc;
+}
+
+/* Container for toggle and label */
+.toggle-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+/* Switch wrapper */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 60px;
+  height: 34px;
+}
+
+/* Hide checkbox */
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+/* Slider background */
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: #ccc;
+  transition: 0.4s;
+  border-radius: 34px;
+}
+
+/* Slider circle */
+.slider::before {
+  position: absolute;
+  content: "";
+  height: 26px;
+  width: 26px;
+  left: 4px;
+  bottom: 4px;
+  background-color: white;
+  transition: 0.4s;
+  border-radius: 50%;
+}
+
+/* On toggle active */
+.switch input:checked + .slider {
+  background-color: #4caf50;
+}
+
+.switch input:checked + .slider::before {
+  transform: translateX(26px);
+}
+
+/* Label text */
+#autoBrightnessLabel {
+  font-size: 16px;
+  font-weight: bold;
+  color: inherit;
+}
+
+/* Light mode style */
+body.light-mode .switch input:checked + .slider {
+  background-color: #34c759; /* brighter green like iOS */
+}
+
+#manualBrightnessLabel {
+  font-weight: bold;
+  font-size: 16px; /* same size as autoBrightnessLabel */
+  color: inherit;  /* inherit color like autoBrightnessLabel */
+}
